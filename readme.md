@@ -1,3 +1,5 @@
+
+
 # Timetable Scheduling System Using Genetic Algorithm
 
 ## Project Description
@@ -75,7 +77,7 @@ To get started with this project, clone the repository and follow the setup inst
    ```
 2. Navigate to the project directory:
    ```sh
-   cd "Genetic Algorithm (Timetable Scheduling)"
+   cd "Genetic-Algorithm-Timetable-Scheduling"
    ```
 3. Install dependencies:
    ```sh
